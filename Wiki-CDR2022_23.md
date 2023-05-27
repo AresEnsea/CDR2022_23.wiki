@@ -1,5 +1,3 @@
-# Welcome to the CDR2022_23 wiki!
-
 ## Ce git contient les projets CubeIDE suivant : 
 principale utilisé à la coupe "PhobosBoardWifiAndStratV2" 2A/Com/PhobosBoardWifiAndStratV2
 principale avec correction de bug mais lidar non fonctionnel "PhobosMainBoard" 2A/Com/PhobosMainBoard
